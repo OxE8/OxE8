@@ -14,7 +14,6 @@
 -
  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Imran404cyber&show_icons=true&theme=tokyonight" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imran404cyber&layout=compact&theme=tokyonight" />
 </p>
  
