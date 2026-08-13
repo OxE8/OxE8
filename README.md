@@ -12,11 +12,7 @@
 </p>
  
 -
- 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imran404cyber&layout=compact&theme=tokyonight" />
-</p>
- 
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Imran404cyber&theme=tokyonight" />
 </p>
