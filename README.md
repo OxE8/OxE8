@@ -65,13 +65,10 @@
 
 # CURRENT MISSION
  - **Building smart automation tools**
- - **Learning advanced Java & Kotlin**
- - **Android app development**
+ - **Learning advanced Coding**
  - **API & backend systems**
- - **Digital innovation**
  
-# Contact
--
+
  
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&labelColor=121212&color=26A5E4&logoWidth=20)](https://t.me/CURLXD)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=121212&color=1877F2&logoWidth=20)](https://www.facebook.com/curl.xd)
@@ -80,11 +77,8 @@
  
 
 
-# DIGITAL DNA
-
 <div align="center"><img src="https://github-profile-trophy.vercel.app/?username=Imran404cyber&theme=matrix&no-frame=true&no-bg=true&margin-w=10"/></div>---
 
-# 
 
 <p align="center">
   <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" />
