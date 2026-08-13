@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://www.facebook.com/curl.xd">
-  <img src="https://raw.githubusercontent.com/Imran404cyber/maintenance/main/assests/Rainbow.gif" width="100%">
+  <img src="https://github.com/Imran404cyber/Imran404cyber/blob/main/assets/Rainbow.gif" width="100%">
   </a>
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=2500&pause=800&color=00FFFF&background=00000000&center=true&vCenter=true&width=1000&lines=SYSTEM+BOOTING...;IMRAN404CYBER+CONNECTED;PYTHON+•+JAVA+•+KOTLIN;AUTOMATION+SPECIALIST;ACCESS+GRANTED+✓" />
 </p>
 <p align="center">
   <a href="https://www.facebook.com/curl.xd">
-  <img src="https://raw.githubusercontent.com/Imran404cyber/maintenance/main/assests/Rainbow.gif" width="100%">
+  <img src="https://github.com/Imran404cyber/Imran404cyber/blob/main/assets/Rainbow.gif" width="100%">
   </a>
 </p>
  
@@ -35,7 +35,7 @@
 </p>
 <p align="center">
   <a href="https://www.facebook.com/curl.xd">
-  <img src="https://raw.githubusercontent.com/Imran404cyber/maintenance/main/assests/Rainbow.gif" width="100%">
+  <img src="https://github.com/Imran404cyber/Imran404cyber/blob/main/assets/Rainbow.gif" width="100%">
   </a>
 </p>
 <p align="center">
@@ -44,7 +44,7 @@
 </p>
 <p align="center">
   <a href="https://www.facebook.com/curl.xd">
-  <img src="https://raw.githubusercontent.com/Imran404cyber/maintenance/main/assests/Rainbow.gif" width="100%">
+  <img src="https://github.com/Imran404cyber/Imran404cyber/blob/main/assets/Rainbow.gif" width="100%">
   </a>
 </p>
  
@@ -96,7 +96,7 @@
 </div>
 <p align="center">
   <a href="https://www.facebook.com/curl.xd">
-  <img src="https://raw.githubusercontent.com/Imran404cyber/maintenance/main/assests/Rainbow.gif" width="100%">
+  <img src="https://github.com/Imran404cyber/Imran404cyber/blob/main/assets/Rainbow.gif" width="100%">
   </a>
 </p>
 
@@ -109,14 +109,14 @@
 
  <p align="center">
   <a href="https://www.facebook.com/curl.xd">
-  <img src="https://raw.githubusercontent.com/Imran404cyber/maintenance/main/assests/Rainbow.gif" width="100%">
+  <img src="https://github.com/Imran404cyber/Imran404cyber/blob/main/assets/Rainbow.gif" width="100%">
   </a>
 </p>
 
 
 <p align="center">
   <a href="https://www.facebook.com/curl.xd">
-  <img src="https://raw.githubusercontent.com/Imran404cyber/maintenance/main/assests/thank_you.jpg" width="100%">
+  <img src="https://github.com/Imran404cyber/Imran404cyber/blob/main/assets/thank_you.jpg" width="100%">
   </a>
 </p>
  
