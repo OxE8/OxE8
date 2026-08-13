@@ -11,13 +11,11 @@
   </a>
 </p>
  
--
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Imran404cyber&theme=tokyonight" />
 </p>
 
-# TECH STACK
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,kotlin,github,vscode" />
